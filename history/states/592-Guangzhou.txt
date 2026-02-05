@@ -1,0 +1,30 @@
+state = {
+	id = 592
+	name = "STATE_592"
+	manpower = 4747963
+	
+	state_category = large_town
+
+	resources = {
+		tungsten = 8.000
+		steel = 15.000
+		chromium = 3.000
+	}
+
+	history = {
+		owner = GXC
+		buildings = {
+			infrastructure = 4
+			arms_factory = 2
+			industrial_complex = 2
+			air_base = 3
+		}
+		add_core_of = GXC
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		1023 7168 7210 10404 12407 
+	}
+}

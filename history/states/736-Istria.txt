@@ -1,0 +1,16 @@
+state={
+	id=736
+	name="STATE_736"
+	provinces={
+		599 11595 11735 
+	}
+	
+	history={
+		owner = YUG
+	}
+	
+	manpower=1063159
+	buildings_max_level_factor=1
+	state_category=city
+	local_supplies=0
+}

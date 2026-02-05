@@ -1,0 +1,21 @@
+state={
+	id=854
+	name="STATE_854"
+	manpower = 3400000
+	
+	state_category = rural
+
+	history = {
+		owner = YUN
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = YUN
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		1172 1196 1653 
+	}
+}

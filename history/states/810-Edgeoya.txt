@@ -1,0 +1,21 @@
+state={
+	id=810
+	name="STATE_810"
+	
+	history={
+		owner = NOR
+		buildings = {
+			infrastructure = 3
+
+		}
+		add_core_of = NOR
+
+	}
+	
+	provinces={
+		13278 13289 13291 13292 13294 13295 13297 13302 13306 13312 13315 13318 
+	}
+	manpower=355251
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

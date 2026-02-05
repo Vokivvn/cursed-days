@@ -1,0 +1,21 @@
+state={
+	id=820
+	name="STATE_820"
+	manpower = 2700000
+	
+	state_category = rural
+	
+	history = {
+		owner = MEN
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = CHI
+		add_core_of = PRC
+		add_core_of = MEN
+	}
+
+	provinces={
+		4525 
+	}
+}

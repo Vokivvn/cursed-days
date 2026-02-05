@@ -1,0 +1,21 @@
+state={
+	id=835
+	name="STATE_835"
+	manpower = 1994285
+	
+	state_category = rural
+
+	history = {
+		owner = GXC
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = GXC
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		1469 4121 4177 
+	}
+}

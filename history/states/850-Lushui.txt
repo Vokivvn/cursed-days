@@ -1,0 +1,21 @@
+state={
+	id=850
+	name="STATE_850"
+	manpower = 534337
+	
+	state_category = pastoral
+
+	history = {
+		owner = YUN
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = YUN
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		12789 
+	}
+}

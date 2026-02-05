@@ -1,0 +1,23 @@
+
+state={
+	id=816
+	name="STATE_816"
+	
+	impassable = yes
+	
+	history={
+		owner = DEN
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = DEN
+
+	}
+	
+	provinces={
+		13241 13251 13265 13266 13398 13402 
+	}
+	manpower=18000
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+}

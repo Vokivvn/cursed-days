@@ -1,0 +1,21 @@
+state={
+	id=612
+	name="STATE_612"
+	manpower = 975200
+	
+	state_category = town
+
+	history={
+		owner = MEN
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = MEN
+		add_core_of = CHI
+		add_core_of = PRC
+	}
+
+	provinces={
+		1551 1608 1796 1811 1871 4222 4495 4555 4612 7048 7545 7578 7648 7674 10363 10372 11752 12331 12348 12448 12554 
+	}
+}

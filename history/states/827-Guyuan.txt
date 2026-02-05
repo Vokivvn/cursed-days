@@ -1,0 +1,22 @@
+state={
+	id=827
+	name="STATE_827"
+	manpower = 1426000
+	
+	state_category = town
+
+	history = {
+		owner = XSM
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+		}
+		add_core_of = PRC
+		add_core_of = CHI
+		add_core_of = XSM
+	}
+
+	provinces={
+		556 
+	}
+}

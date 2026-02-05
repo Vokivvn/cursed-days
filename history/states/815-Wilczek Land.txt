@@ -1,0 +1,21 @@
+
+state={
+	id=815
+	name="STATE_815"
+	
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = SOV
+
+	}
+	
+	provinces={
+		13405 13406 13408 13409 13410 13412 13413 13415 13416 13417 13419 13420 13421 13423 13424 
+	}
+	manpower=23590
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

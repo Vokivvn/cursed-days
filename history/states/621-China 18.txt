@@ -1,0 +1,22 @@
+state = {
+	id = 621
+	name = "STATE_621"
+	manpower = 1682662
+	
+	state_category = pastoral
+
+	history = {
+		owner = MEN
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+		add_core_of = CHI
+		add_core_of = PRC
+		add_core_of = MEN
+	}
+
+	provinces = {
+		2087 10629 12609 12880 
+	}
+}

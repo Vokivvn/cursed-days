@@ -1,0 +1,30 @@
+state = {
+	id = 325
+	name = "STATE_325"
+	manpower = 6250000
+	
+	state_category = large_city
+
+	resources = {
+		tungsten = 2.000
+	}
+
+	history = {
+		owner = YUN
+		victory_points = {
+			1319 10 
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 3
+		}
+		add_core_of = PRC
+		add_core_of = CHI
+		add_core_of = YUN
+	}
+
+	provinces = {
+		7446 12841 
+	}
+}

@@ -1,0 +1,20 @@
+state = {
+	id = 755
+	name = "STATE_755"
+	manpower = 2943653
+	
+	state_category = rural
+
+	history = {
+		owner = PRC
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		1778 2028 5076 5100 7971 7997 12596 12820 
+	}
+}

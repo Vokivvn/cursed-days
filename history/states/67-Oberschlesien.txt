@@ -1,0 +1,20 @@
+state={
+	id=67
+	name="STATE_67"
+	resources={
+		steel=19
+		aluminium=6
+	}
+	provinces={
+		479 552 3283 3438 3510 3545 6462 6512 9457 9470 9511 9570 11467 
+	}
+	
+	history={
+		owner = POL
+	}
+	
+	manpower=1402591
+	buildings_max_level_factor=1
+	state_category=city
+	local_supplies=0
+}

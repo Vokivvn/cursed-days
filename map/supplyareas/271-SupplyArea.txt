@@ -1,0 +1,9 @@
+
+supply_area={
+	id=271
+	name="SUPPLYAREA_271"
+	value=8
+	states={
+		600 750 620 606 831 607 
+	}
+}

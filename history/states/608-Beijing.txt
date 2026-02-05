@@ -1,0 +1,25 @@
+state = {
+	id = 608
+	name = "STATE_608"
+	manpower = 13569194
+	
+	state_category = megalopolis
+
+	history = {
+		owner = PRC
+		victory_points = {
+			9843 40 
+		}
+		buildings = {
+			infrastructure = 10
+			industrial_complex = 5
+			air_base = 4
+		}
+		add_core_of = CHI
+		add_core_of = PRC
+	}
+
+	provinces = {
+		3955 4140 6904 9776 9843 11761 11822 13427 13437 
+	}
+}

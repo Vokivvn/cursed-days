@@ -1,0 +1,21 @@
+state={
+	id=846
+	name="STATE_846"
+	manpower = 1244769
+	
+	state_category = rural
+
+	history = {
+		owner = YUN
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = YUN
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		4937 
+	}
+}

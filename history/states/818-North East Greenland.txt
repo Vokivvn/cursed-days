@@ -1,0 +1,20 @@
+state={
+	id=818
+	name="STATE_818"
+	
+	history={
+		owner = DEN
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = DEN
+
+	}
+	
+	provinces={
+		13236 13267 13400 
+	}
+	manpower=18000
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+}

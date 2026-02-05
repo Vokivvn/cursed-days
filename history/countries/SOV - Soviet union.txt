@@ -1,0 +1,25 @@
+﻿capital = 219 # Moscow
+
+oob = "SOV_1980"
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+recruit_character = SOV_mikhail_suslov
+
+create_faction = Warsawpact
+add_to_faction = SOV
+add_to_faction = POL
+add_to_faction = CZE
+add_to_faction = GER
+add_to_faction = BUL
+add_to_faction = FIN
+add_to_faction = ROM
+add_to_faction = HUN
+add_to_faction = GRE
+add_to_faction = JPR
+add_to_faction = MON

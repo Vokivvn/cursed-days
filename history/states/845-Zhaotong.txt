@@ -1,0 +1,21 @@
+state={
+	id=845
+	name="STATE_845"
+	manpower = 5213521
+	
+	state_category = large_town
+
+	history = {
+		owner = YUN
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = YUN
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		5072 
+	}
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 328
+	name = "STATE_328"
+	manpower = 24618191
+	
+	state_category = large_town
+
+	resources = {
+		aluminium=7.000
+	}
+
+	history = {
+		owner = PRC
+		victory_points = {
+			4572 5 
+		}
+		buildings = {
+			infrastructure = 6
+			industrial_complex = 4
+		}
+		add_core_of = CHI
+		add_core_of = PRC
+	}
+
+	provinces = {
+		930 946 1499 1567 3913 3932 4503 4561 4572 4633 4642 6947 7523 7652 7663 9866 9913 11744 11864 
+	}
+}

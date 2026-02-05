@@ -1,0 +1,15 @@
+state={
+	id=113
+	name="STATE_113"
+	resources={
+		aluminium=0
+		steel=2
+	}
+	provinces={
+		303 369 3359 11303 
+	}
+	manpower=1357600
+	buildings_max_level_factor=1
+	state_category=city
+	local_supplies=0
+}

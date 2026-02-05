@@ -1,0 +1,24 @@
+state = {
+	id = 607
+	name = "STATE_607"
+	manpower = 92236854
+	
+	state_category = city
+
+	history = {
+		owner = PRC
+		victory_points = {
+			9958 10 
+		}
+		buildings = {
+			infrastructure = 7
+			industrial_complex = 2
+		}
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		1004 1139 1603 4066 4114 4144 4158 4519 4547 4606 6932 7074 7126 7459 7508 7540 7568 7656 9958 9995 10098 10364 10434 10446 11931 11933 12012 12426 13444 
+	}
+}

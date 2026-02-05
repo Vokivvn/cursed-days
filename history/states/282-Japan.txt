@@ -1,0 +1,14 @@
+state={
+	id=282
+	name="STATE_282"
+	resources={
+		aluminium=1
+	}
+	provinces={
+		1097 1182 4184 4188 9998 
+	}
+	manpower=13773000
+	buildings_max_level_factor=1
+	state_category=megalopolis
+	local_supplies=0
+}

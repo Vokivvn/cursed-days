@@ -1,0 +1,30 @@
+state = {
+	id = 326
+	name = "STATE_326"
+	manpower = 6864346
+
+	state_category = megalopolis
+
+	history = {
+		owner = HKG
+		victory_points = {
+			10062 20 
+		}
+		buildings = {
+			infrastructure = 10
+			arms_factory = 3
+			industrial_complex = 4
+			air_base = 5
+			dockyard = 6
+			10062 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = HKG
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+	provinces = {
+		10062
+	}
+}

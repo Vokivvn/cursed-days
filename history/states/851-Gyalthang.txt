@@ -1,0 +1,21 @@
+state={
+	id=851
+	name="STATE_851"
+	manpower = 400182
+	
+	state_category = pastoral
+
+	history = {
+		owner = TIB
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = TIB
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		8126 
+	}
+}

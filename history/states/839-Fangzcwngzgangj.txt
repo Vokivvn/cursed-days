@@ -1,0 +1,30 @@
+state={
+	id=839
+	name="STATE_839"
+	manpower = 866927
+	
+	state_category = rural
+
+	history = {
+		owner = GXC
+		victory_points = {
+			10404 3 
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			dockyard = 3
+			10004 = {
+				naval_base = 2
+			}
+
+		}
+		add_core_of = GXC
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		10004 
+	}
+}

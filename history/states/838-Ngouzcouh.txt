@@ -1,0 +1,21 @@
+state={
+	id=838
+	name="STATE_838"
+	manpower = 2882200
+	
+	state_category = town
+
+	history = {
+		owner = GXC
+		buildings = {
+			infrastructure = 4
+		}
+		add_core_of = GXC
+		add_core_of = PRC
+		add_core_of = CHI
+	}
+
+	provinces={
+		4152 7044 
+	}
+}

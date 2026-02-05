@@ -1,0 +1,40 @@
+
+state={
+	id=807
+	name="STATE_807"
+
+	history={
+		owner = NOR
+		buildings = {
+			infrastructure = 3
+
+		}
+		victory_points = {
+			13303 10 
+		}
+		victory_points = {
+			13298 5 
+		}
+		victory_points = {
+			13301 5 
+		}
+		victory_points = {
+			13288 5 
+		}
+		victory_points = {
+			13327 5 
+		}
+		victory_points = {
+			13326 5 
+		}
+		add_core_of = NOR
+
+	}
+
+	provinces={
+		13258 13279 13280 13281 13282 13283 13284 13285 13286 13287 13288 13290 13293 13296 13298 13299 13300 13301 13303 13304 13305 13307 13308 13311 13314 13317 13320 13321 13325 13327 13330 13331 13333 13337 13338 13340 13341 13344 13349 13353 13356 13364 13366 13367 13384 
+	}
+	manpower=355251
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

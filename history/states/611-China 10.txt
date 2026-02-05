@@ -1,0 +1,25 @@
+state={
+	id=611
+	name="STATE_611"
+	manpower = 2284414
+	
+	state_category = rural
+
+	history={
+		owner = MEN
+		victory_points = {
+			11752 3 
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = CHI
+		add_core_of = PRC
+		add_core_of = MEN
+	}
+
+	provinces={
+		7158 10424 12403 13432 
+	}
+}

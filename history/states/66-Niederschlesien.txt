@@ -1,0 +1,20 @@
+state={
+	id=66
+	name="STATE_66"
+	resources={
+		steel=50
+		aluminium=16
+	}
+	provinces={
+		3572 6534 6595 11517 
+	}
+	
+	history={
+		owner = GER
+	}
+	
+	manpower=3052726
+	buildings_max_level_factor=1
+	state_category=large_city
+	local_supplies=0
+}
